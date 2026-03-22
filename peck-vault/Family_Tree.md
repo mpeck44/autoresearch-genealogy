@@ -26,7 +26,6 @@ Michael Peck
 - Spouse: Richard Millheim (dates unknown)
 - Associated locations: Hecktown, PA and Nazareth, PA (Northampton County)
 - Grandmother of Michael Peck
-- Note: surname also seen spelled "Millhiem" — correct spelling to be confirmed by source documents
 - Sources: family knowledge (unverified)
 
 **Richard Millheim** (b. unknown; d. unknown)
@@ -48,7 +47,6 @@ Michael Peck
 
 | Person | Field | Source A | Source B | Resolution |
 |---|---|---|---|---|
-| Gladys Millheim | surname spelling | "Millhiem" (family recollection) | "Millheim" (related family: Gilbert C. and Mae M.) | Pending source confirmation; "Millheim" used as working spelling |
 | Gladys Millheim | death year | approximately 2022 (family recollection) | unknown | Pending obituary or death record |
 
 ## Geographic Origins

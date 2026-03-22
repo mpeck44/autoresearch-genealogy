@@ -44,12 +44,10 @@ All information currently derives from family oral history and is unverified aga
 
 | Field | Source A | Source B | Resolution |
 |---|---|---|---|
-| Surname spelling | "Millhiem" (family recollection) | "Millheim" (related family: Gilbert C. and Mae M.) | Working spelling: "Millheim." Confirm against obituary or death record. |
 | Death year | "approximately 2022" (family recollection) | unknown | Pending source confirmation |
 
 ## Research Notes
 
 - Obituary search is the highest-priority action. A 2022 obituary would likely provide: full birth name, birthdate, birthplace, maiden name, children, and confirmation of relationship to Gilbert C. Millheim.
 - Suggested search: `"Gladys Millheim" obituary Nazareth Pennsylvania 2022`
-- Also search: `"Gladys Millhiem" obituary` (alternate spelling)
-- Find a Grave: search Northampton County, PA for both spellings
+- Find a Grave: search Northampton County, PA

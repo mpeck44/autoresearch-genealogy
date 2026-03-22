@@ -11,14 +11,7 @@ Research gaps and unresolved questions, organized by priority and family line. U
 
 ## High Priority (Would Significantly Advance Understanding)
 
-### 1. Correct spelling of surname: Millheim or Millhiem?
-- **The conflict**: Family recollection uses "Millhiem" but the related couple Gilbert C. and Mae M. use "Millheim." These could be variant spellings of the same family or a transcription drift.
-- **Impact**: All searches depend on correct spelling. Wrong spelling will miss records.
-- **Next step**: Search for Gladys's death record or obituary in Northampton County, PA (approximately 2022). Search Find a Grave for both spellings.
-- **Possible resolution**: "Millheim" is likely correct; "Millhiem" is a transposition common in handwritten records.
-- **Evidence update**: Pending
-
-### 2. Exact birth and death dates for Gladys Millheim
+### 1. Exact birth and death dates for Gladys Millheim
 - **The question**: No dates are currently known. Death is estimated as approximately 2022.
 - **Minimum records needed**: Obituary, death certificate, or Social Security Death Index entry
 - **Search strategy**: Search local Pennsylvania newspapers (Morning Call, Express-Times) for obituaries; search SSDI; search Find a Grave for Northampton County, PA

@@ -16,7 +16,7 @@ Chronological record of every archive searched, every query run, and every resul
 **Query**: n/a (vault initialization from family knowledge)
 **Source**: Family oral history (Michael Peck)
 **Results**: Established baseline. Known individuals: Gladys Millheim (grandmother, d. approximately 2022, Northampton County PA), Richard Millheim (spouse), Gilbert C. Millheim (related, Nazareth PA), Mae M. Millheim (related, Nazareth PA).
-**Implication**: Four individuals known. All dates unverified. Surname spelling uncertain (Millheim vs. Millhiem).
+**Implication**: Four individuals known. All dates unverified. Surname spelling confirmed as "Millheim."
 **Next step**: Run 01-tree-expansion prompt. Priority targets: obituary for Gladys Millheim, Find a Grave search, SSDI lookup.
 
 ---

@@ -17,7 +17,6 @@ Push every branch of the Millheim family tree as far back as possible using web 
 - Do not trust user-contributed trees (Geni, Ancestry hints) without corroboration from at least one independent source.
 - Do not modify existing dates or names during expansion; that is the cross-reference audit's job.
 - Mark any unverified additions with `(unverified)` in the tree.
-- Search both spellings: "Millheim" and "Millhiem." Use whichever the source uses, but note the discrepancy in Data Discrepancies.
 
 **Iterations**: 8
 
@@ -35,9 +34,7 @@ Push every branch of the Millheim family tree as far back as possible using web 
 
    For Gladys Millheim:
    - `"Gladys Millheim" obituary Northampton Pennsylvania 2022`
-   - `"Gladys Millhiem" obituary Pennsylvania 2022`
    - `site:findagrave.com "Gladys Millheim" Pennsylvania`
-   - `site:findagrave.com "Gladys Millhiem" Pennsylvania`
    - `"Gladys Millheim" Nazareth Pennsylvania`
    - `"Gladys Millheim" Hecktown Pennsylvania`
    - Social Security Death Index: search SSDI on FamilySearch for "Gladys Millheim" Pennsylvania
